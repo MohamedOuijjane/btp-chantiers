@@ -1,6 +1,6 @@
-fastapi==0.162.6
-uvicorn[standard]==0.54.0
-SQLAlchemy==2.1.8
-psycopg[binary]==3.3.9
-pydantic==2.14.3
-httpx==0.28.1
+fastapi==0.167.0
+uvicorn[standard]==0.56.0
+SQLAlchemy==2.1.10
+psycopg[binary]==3.3.10
+pydantic==2.14.4
+httpx==0.29.0
